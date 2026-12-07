@@ -2,6 +2,10 @@
 
 # Laravel Rust Apollo
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-apollo?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-apollo/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-apollo/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-apollo/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-apollo?style=flat-square)](LICENSE.md)
+
 [Apollo.io](https://www.apollo.io/) API client for [Laravel for Rust](https://laravel.com/rust): people and company search, person enrichment (single and bulk) and company enrichment.
 
 Rust port of [jeffersongoncalves/laravel-apollo](https://github.com/jeffersongoncalves/laravel-apollo). The PHP package's comma-separated filter strings are `Vec<String>` fields here.
