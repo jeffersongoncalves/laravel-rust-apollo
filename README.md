@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-apollo](https://github.com/jeffersongon
 
 ```toml
 [dependencies]
-laravel-rust-apollo = "0.1"
+jeffersongoncalves-laravel-rust-apollo = "0.1"
 ```
 
 ```rust

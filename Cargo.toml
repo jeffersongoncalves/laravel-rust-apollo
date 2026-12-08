@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-apollo"
+name = "jeffersongoncalves-laravel-rust-apollo"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Apollo.io API client for Laravel for Rust: people and company sea
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-apollo"
 keywords = ["laravel", "apollo", "sales", "enrichment", "api-client"]
+
+[lib]
+name = "laravel_rust_apollo"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
